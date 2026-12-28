@@ -1,0 +1,8 @@
+[package]
+name = "attos-hal"
+version = "0.1.0"
+edition = "2021"
+description = "Atto OS hardware abstraction layer: Clock/Uart/Console traits, fake devices and a device table"
+license = "MIT"
+
+[dependencies]
